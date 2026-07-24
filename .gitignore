@@ -1,0 +1,8 @@
+# Secrets et identifiants
+*.pfx
+*.pem
+*.env
+azureauth.json
+
+# Fichiers PowerShell temporaires
+*.ps1xml.bak
